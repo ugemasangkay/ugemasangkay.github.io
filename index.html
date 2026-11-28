@@ -80,7 +80,7 @@
   :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
   .skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: var(--paper); padding: 8px 14px; border-radius: 6px; z-index: 50; }
   .skip:focus { left: 8px; }
-  .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
 
   /* top bar */
   .bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
@@ -95,7 +95,7 @@
   @media (max-width: 640px) { .nav a { display: none; } }
 
   /* hero */
-  .hero { padding: 72px 0 56px; }
+  .hero { padding-top: 72px; padding-bottom: 56px; }
   .hero h1 {
     font-family: var(--display);
     font-weight: 700;
@@ -114,7 +114,7 @@
   .btn.ghost:hover { background: var(--accent-soft); }
 
   /* pipeline */
-  .pipeline { padding: 8px 0 72px; }
+  .pipeline { padding-top: 8px; padding-bottom: 72px; }
   .pipeline h2, section h2 { font-family: var(--display); font-weight: 700; font-size: clamp(1.7rem, 4vw, 2.3rem); letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 8px; }
   .sub { color: var(--ink-soft); margin: 0 0 28px; max-width: 80ch; }
   .stages { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; position: relative; }
@@ -161,6 +161,9 @@
   .pover :focus-visible, .pcard:focus-visible { outline-color: #9aa9ff; }
   .tip { color: var(--ink-soft); font-size: 0.92rem; margin: 14px 0 0; }
 
+  @media (max-width: 480px) {
+    .work { grid-template-columns: minmax(0, 1fr); }
+  }
   /* portrait */
   .hero-grid { display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: center; }
   .portrait { margin: 0; width: 300px; aspect-ratio: 1; border-radius: 28px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); }
